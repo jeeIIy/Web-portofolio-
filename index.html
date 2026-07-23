@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Visi Masa Depan - Jee Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;family=Inter:wght@400;500&amp;family=Geist:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface-tint": "#006399",
+                    "secondary-container": "#5dcafd",
+                    "on-tertiary-container": "#e7fbff",
+                    "on-secondary-fixed-variant": "#004d68",
+                    "on-secondary-fixed": "#001e2c",
+                    "error-container": "#ffdad6",
+                    "surface": "#f4fafd",
+                    "inverse-surface": "#2b3234",
+                    "secondary": "#006688",
+                    "outline-variant": "#bfc7d1",
+                    "tertiary-container": "#53777e",
+                    "on-primary-fixed": "#001d32",
+                    "primary-fixed": "#cde5ff",
+                    "surface-container": "#e8eff1",
+                    "secondary-fixed-dim": "#77d1ff",
+                    "surface-container-high": "#e2e9ec",
+                    "primary": "#005d90",
+                    "on-primary-container": "#f3f7ff",
+                    "tertiary-fixed": "#c3e9f1",
+                    "on-tertiary-fixed-variant": "#284c53",
+                    "surface-container-lowest": "#ffffff",
+                    "tertiary": "#3b5e65",
+                    "surface-container-highest": "#dde4e6",
+                    "inverse-on-surface": "#ebf2f4",
+                    "error": "#ba1a1a",
+                    "on-background": "#161d1f",
+                    "on-secondary": "#ffffff",
+                    "on-primary-fixed-variant": "#004b74",
+                    "on-error": "#ffffff",
+                    "on-surface": "#161d1f",
+                    "on-primary": "#ffffff",
+                    "on-secondary-container": "#005370",
+                    "outline": "#707881",
+                    "on-tertiary": "#ffffff",
+                    "primary-container": "#0077b6",
+                    "primary-fixed-dim": "#94ccff",
+                    "on-tertiary-fixed": "#001f24",
+                    "secondary-fixed": "#c2e8ff",
+                    "on-surface-variant": "#404850",
+                    "surface-variant": "#dde4e6",
+                    "surface-dim": "#d4dbdd",
+                    "surface-bright": "#f4fafd",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#a8cdd5",
+                    "background": "#f4fafd",
+                    "surface-container-low": "#eef5f7",
+                    "inverse-primary": "#94ccff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "margin-desktop": "80px",
+                    "base": "8px",
+                    "gutter": "24px",
+                    "margin-mobile": "20px",
+                    "container-max": "1200px"
+            },
+            "fontFamily": {
+                    "headline-xl-mobile": ["Montserrat"],
+                    "headline-md": ["Montserrat"],
+                    "label-mono": ["Geist"],
+                    "body-md": ["Inter"],
+                    "headline-xl": ["Montserrat"],
+                    "headline-lg": ["Montserrat"],
+                    "body-lg": ["Inter"]
+            },
+            "fontSize": {
+                    "headline-xl-mobile": ["32px", {"lineHeight": "1.2", "fontWeight": "700"}],
+                    "headline-md": ["24px", {"lineHeight": "1.3", "fontWeight": "600"}],
+                    "label-mono": ["14px", {"lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "500"}],
+                    "body-md": ["16px", {"lineHeight": "1.6", "fontWeight": "400"}],
+                    "headline-xl": ["48px", {"lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "1.2", "fontWeight": "600"}],
+                    "body-lg": ["18px", {"lineHeight": "1.6", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        body { background-color: #f4fafd; color: #161d1f; overflow-x: hidden; }
+        .glass-panel {
+            backdrop-filter: blur(20px);
+            background: rgba(202, 240, 248, 0.4);
+            border: 1px solid rgba(112, 120, 129, 0.2);
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pulse-animation {
+            animation: pulse-ring 3s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+        }
+        @keyframes pulse-ring {
+            0% { transform: scale(0.95); opacity: 0.5; }
+            50% { transform: scale(1.05); opacity: 0.3; }
+            100% { transform: scale(0.95); opacity: 0.5; }
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+</head>
+<body class="flex flex-col min-h-screen">
+<!-- TopAppBar -->
+<header class="fixed top-0 z-50 w-full h-16 flex items-center justify-between px-margin-mobile md:px-margin-desktop bg-surface/40 backdrop-blur-xl border-b border-outline-variant/30 shadow-[0_8px_32px_0_rgba(0,99,153,0.05)]">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="A professional and warm portrait of a young student named Jee, with a gentle smile, captured in soft studio lighting. The background is a clean, medical-themed gradient of light blues and whites, reflecting a clinical yet compassionate atmosphere. The image is crisp, with high resolution, embodying a sense of future-readiness and empathy." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCRUxl0yU2yaUGZR8LUAxUzuUnquAf4v9c4hgmBY_ljBh-8lfjE6lc92jdS0Vfn4wTjCZLeE1nUEHU3AVU1MX1FFZgls52LPzQJp4m7YgTjNrYMCPHU9c9HjVY6MiD5B_lye1VTyxTKcpXuegRtZj6MBzwkhEo1dckiCUcLfrajQn89vOxyJwacSwFj5qGLeNqjgPE7esdbz-5FZWUnyz1nx4G582zzoqx_BoeXHmBFhQYfNfrOQW5N"/>
+</div>
+<span class="font-headline-md text-headline-md-mobile font-bold tracking-tighter text-primary">JEE</span>
+</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="#">Intro</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="#">Learn</a>
+<a class="font-label-mono text-label-mono text-on-surface-variant hover:text-primary transition-colors" href="#">Skills</a>
+<a class="font-label-mono text-label-mono text-primary font-bold" href="#">Works</a>
+</div>
+<button class="material-symbols-outlined text-primary hover:opacity-80 transition-opacity p-2">monitoring</button>
+</header>
+<main class="flex-grow pt-24 pb-32">
+<!-- Visionary Hero Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop">
+<div class="relative w-full rounded-[2rem] overflow-hidden min-h-[618px] flex flex-col items-center justify-center text-center p-8 md:p-16">
+<!-- Background Shader -->
+
+<div class="max-w-4xl space-y-8 animate-fade-in-up">
+<div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-primary-container/10 border border-primary/20 backdrop-blur-sm">
+<span class="material-symbols-outlined text-primary text-sm">visibility</span>
+<span class="font-label-mono text-label-mono text-primary uppercase">Vision 2030</span>
+</div>
+<h1 class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-surface tracking-tight">
+                        Membentuk Masa Depan <span class="text-primary italic">Keperawatan Digital</span>
+</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant leading-relaxed">
+                        Visi saya adalah mengharmonisasikan sentuhan kemanusiaan dalam keperawatan dengan presisi teknologi informasi untuk menciptakan ekosistem kesehatan yang lebih cerdas.
+                    </p>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-8">
+<div class="glass-panel p-6 rounded-2xl text-left border border-outline-variant/30 hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">clinical_notes</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mb-2">Rekam Medis</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Digitalisasi menyeluruh untuk akses data pasien yang cepat dan akurat di setiap titik layanan.</p>
+</div>
+<div class="glass-panel p-6 rounded-2xl text-left border border-outline-variant/30 hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">interactive_space</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mb-2">Edukasi Pasien</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Platform interaktif yang memberdayakan pasien dengan pengetahuan kesehatan yang valid.</p>
+</div>
+<div class="glass-panel p-6 rounded-2xl text-left border border-outline-variant/30 hover:border-primary/50 transition-all group">
+<span class="material-symbols-outlined text-primary text-3xl mb-4 group-hover:scale-110 transition-transform">account_tree</span>
+<h3 class="font-headline-md text-headline-md-mobile text-on-surface mb-2">Transparansi</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Aliran informasi yang terbuka untuk kolaborasi medis yang lebih efektif dan efisien.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Commitment Section -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-24">
+<div class="bg-primary-container rounded-[2rem] p-12 md:p-24 relative overflow-hidden shadow-2xl">
+<!-- Abstract Medical Pattern -->
+<div class="absolute top-0 right-0 w-1/2 h-full opacity-10 pointer-events-none">
+<svg class="w-full h-full scale-150" viewbox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+<path d="M44.7,-76.4C58.2,-69.2,70,-58.5,77.5,-45.5C85,-32.5,88.2,-17.2,86.6,-2.4C85,12.5,78.6,26.9,69.5,39.1C60.4,51.3,48.7,61.4,35.4,68.2C22.1,75.1,7.2,78.7,-8,78.9C-23.2,79.1,-38.7,75.9,-51.7,68.1C-64.7,60.3,-75.2,47.9,-80.6,33.9C-86,19.9,-86.3,4.3,-82.9,-10C-79.5,-24.3,-72.4,-37.2,-62.4,-47.5C-52.4,-57.8,-39.5,-65.5,-26.4,-73.1C-13.3,-80.7,0.1,-88.2,14.2,-87.9C28.3,-87.6,44.7,-76.4,44.7,-76.4Z" fill="#FFFFFF" transform="translate(100 100)"></path>
+</svg>
+</div>
+<div class="relative z-10 space-y-6">
+<h2 class="font-label-mono text-label-mono text-on-primary uppercase tracking-widest">Komitmen Personal</h2>
+<blockquote class="font-headline-xl text-headline-xl-mobile md:text-headline-xl text-on-primary leading-tight">
+                        "Saya berkomitmen untuk menjadi perawat yang adaptif, terus belajar di perbatasan antara <span class="underline decoration-secondary-container underline-offset-8">sains medis</span> dan <span class="underline decoration-secondary-container underline-offset-8">logika perangkat lunak</span>."
+                    </blockquote>
+<div class="flex items-center gap-4 pt-4">
+<div class="h-[1px] w-12 bg-on-primary opacity-50"></div>
+<span class="font-headline-md text-on-primary">Jee</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Final Message & Contact -->
+<section class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop mt-32 text-center">
+<div class="space-y-12">
+<div class="space-y-4">
+<h2 class="font-headline-lg text-headline-lg-mobile text-on-surface">Terima Kasih</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                        Terima kasih telah melihat portfolio dan perjalanan belajar saya. Saya selalu terbuka untuk diskusi mengenai kesehatan, teknologi, atau kolaborasi pendidikan.
+                    </p>
+</div>
+<!-- Contact Card -->
+<div class="glass-panel max-w-lg mx-auto rounded-3xl p-8 shadow-xl border border-outline-variant/20 hover:scale-[1.02] transition-transform">
+<div class="space-y-6">
+<div class="flex flex-col items-center">
+<span class="font-headline-md text-primary mb-1">Jee</span>
+<span class="font-label-mono text-label-mono text-on-surface-variant">SMA Stella Duce 1 Yogyakarta</span>
+<div class="flex gap-2 mt-2">
+<span class="px-3 py-1 rounded-full bg-secondary-container/20 text-secondary text-xs font-bold uppercase tracking-wider">Nurse Aspirant</span>
+<span class="px-3 py-1 rounded-full bg-tertiary-fixed/30 text-tertiary text-xs font-bold uppercase tracking-wider">Web Student</span>
+</div>
+</div>
+<div class="grid grid-cols-3 gap-4">
+<a class="flex flex-col items-center gap-2 group" href="#">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-all shadow-sm">
+<span class="material-symbols-outlined">link</span>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant group-hover:text-primary">LinkedIn</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-all shadow-sm">
+<span class="material-symbols-outlined">terminal</span>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant group-hover:text-primary">GitHub</span>
+</a>
+<a class="flex flex-col items-center gap-2 group" href="#">
+<div class="w-12 h-12 rounded-2xl bg-surface-container flex items-center justify-center group-hover:bg-primary-container group-hover:text-on-primary-container transition-all shadow-sm">
+<span class="material-symbols-outlined">mail</span>
+</div>
+<span class="font-label-mono text-[10px] text-on-surface-variant group-hover:text-primary">Contact</span>
+</a>
+</div>
+<button class="w-full py-4 rounded-full bg-primary text-on-primary font-bold hover:scale-105 active:scale-95 transition-all shadow-lg flex items-center justify-center gap-2">
+<span>Hubungi Saya</span>
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 pb-safe bg-surface/40 backdrop-blur-xl border-t border-outline-variant/30 z-50 shadow-[0_-8px_32px_0_rgba(0,99,153,0.05)] rounded-t-xl">
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined">home</span>
+<span class="font-label-mono text-label-mono">Intro</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined">school</span>
+<span class="font-label-mono text-label-mono">Learn</span>
+</div>
+<div class="flex flex-col items-center justify-center text-on-surface-variant px-4 py-1 hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined">medical_services</span>
+<span class="font-label-mono text-label-mono">Skills</span>
+</div>
+<div class="flex flex-col items-center justify-center bg-primary-container text-on-primary-container rounded-full px-4 py-1 scale-110 duration-300 ease-out cursor-pointer">
+<span class="material-symbols-outlined">terminal</span>
+<span class="font-label-mono text-label-mono">Works</span>
+</div>
+</nav>
+<!-- Footer -->
+<footer class="bg-surface-container-low py-12 px-margin-mobile w-full border-t border-outline-variant/20 mt-auto flex flex-col items-center gap-4">
+<div class="flex gap-6">
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">GitHub</a>
+<a class="font-body-md text-on-surface-variant hover:text-primary transition-colors" href="#">Contact</a>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant text-center">
+            © 2024 Digital Nurse Aspirant • <span class="font-label-mono text-tertiary">Jee</span>
+</p>
+</footer>
+<script>
+        // Micro-interaction for fade-in effect on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-10');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section').forEach(section => {
+            section.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-10');
+            observer.observe(section);
+        });
+
+        // Hover effect for interactive panels
+        document.querySelectorAll('.glass-panel').forEach(panel => {
+            panel.addEventListener('mousemove', (e) => {
+                const rect = panel.getBoundingClientRect();
+                const x = e.clientX - rect.left;
+                const y = e.clientY - rect.top;
+                panel.style.setProperty('--mouse-x', `${x}px`);
+                panel.style.setProperty('--mouse-y', `${y}px`);
+            });
+        });
+    </script>
+</body></html>
